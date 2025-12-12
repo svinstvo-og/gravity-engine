@@ -26,7 +26,7 @@ tasks.withType(JavaCompile) {
 
 application {
   mainModule = 'svinstvo.gravity'
-  mainClass = 'svinstvo.gravity.HelloApplication'
+  mainClass = 'svinstvo.gravity.Main'
 }
 
 javafx {
